@@ -1,18 +1,18 @@
-body {
-    background-color: #f8f9fa;
+﻿body {
+    background-color: #f3f6f4;
     font-family: 'Poppins', sans-serif;
 }
 
 .card {
     border: none;
     border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 12px rgba(46, 58, 20, 0.10);
     transition: all 0.3s ease-in-out;
 }
 
 .card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    box-shadow: 0 8px 20px rgba(46, 58, 20, 0.16);
 }
 
 .navbar-brand {
@@ -24,30 +24,30 @@ body {
 }
 
 .text-primary {
-    color: #0d6efd !important;
+    color: #5b6e2c !important;
 }
 
 .text-success {
-    color: #198754 !important;
+    color: #7d8d39 !important;
 }
 
 .text-info {
-    color: #0dcaf0 !important;
+    color: #ff5a22 !important;
 }
 
 .btn-primary {
-    background-color: #0d6efd;
-    border-color: #0d6efd;
+    background-color: #5b6e2c;
+    border-color: #5b6e2c;
 }
 
 .btn-success {
-    background-color: #198754;
-    border-color: #198754;
+    background-color: #7d8d39;
+    border-color: #7d8d39;
 }
 
 .btn-info {
-    background-color: #0dcaf0;
-    border-color: #0dcaf0;
+    background-color: #ff5a22;
+    border-color: #ff5a22;
 }
 
 @media (max-width: 768px) {

@@ -1,131 +1,662 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Unicircle - Connect Your World</title>
+    <meta name="description" content="UniCircle - The Unified Student Ecosystem. A secure, university-focused platform designed to simplify essential non-academic activities.">
+    <title>UniCircle - The Unified Student Ecosystem</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
 </head>
 <body>
 
-    <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg fixed-top site-nav">
         <div class="container">
-            <a class="navbar-brand" href="#">Unicircle</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                <span class="brand-mark">UC</span>
+                <span class="brand-text">UniCircle</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
                     <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#objectives">Objectives</a></li>
                     <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#preview">Preview</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#planning">Planning</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#docs">Documentation</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-brand btn-sm px-3" href="#wishlist"><i class="bi bi-heart-fill me-1"></i>Join Wishlist</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <header class="hero">
-        <div class="container">
-            <h1>Welcome to <span class="brand-name">Unicircle</span></h1>
-            <p>The future of social connection is here. Join us and rediscover your community.</p>
-            <a href="#" class="btn btn-light btn-lg">Get Started</a>
+    <!-- ================= HERO ================= -->
+    <header id="home" class="hero">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="container position-relative">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="eyebrow"><i class="bi bi-shield-check me-2"></i>Verified student-only ecosystem</span>
+                    <h1 class="hero-title">UniCircle<span class="dot">.</span></h1>
+                    <p class="hero-lead">The Unified Student Ecosystem</p>
+                    <p class="hero-desc">The platform integrates three core student support services&mdash;an online marketplace, accommodation and roommate matching, and tutoring and learning assistance&mdash;within one secure and centralized environment.</p>
+                    <div class="d-flex flex-wrap gap-3 mt-4">
+                        <a href="#wishlist" class="btn btn-brand btn-lg px-4"><i class="bi bi-heart-fill me-2"></i>Join the Wishlist</a>
+                        <button type="button" class="btn btn-ghost btn-lg px-4" data-bs-toggle="modal" data-bs-target="#pdfModal"
+                                data-pdf="Documentation/Requirement%20Analyssis.pdf" data-title="Software Requirements Specification">
+                            <i class="bi bi-file-earmark-pdf me-2"></i>View PDF
+                        </button>
+                    </div>
+                    <div class="hero-stats row g-3 mt-4">
+                        <div class="col-6 col-md-3">
+                            <div class="stat">
+                                <span class="stat-value">5-week</span>
+                                <span class="stat-label">Delivery plan</span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="stat">
+                                <span class="stat-value">3</span>
+                                <span class="stat-label">Developers</span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="stat">
+                                <span class="stat-value">Tk 540K</span>
+                                <span class="stat-label">Project budget</span>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="stat">
+                                <span class="stat-value">10,000</span>
+                                <span class="stat-label">Concurrent users</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-visual">
+                        <div class="phone-frame hero-phone">
+                            <img src="assets/images/docs/requirement_analyssis_p33_7.png" alt="UniCircle splash screen from the SRS UI/UX specification">
+                        </div>
+                        <div class="float-card float-card-1">
+                            <i class="bi bi-bag-check"></i>
+                            <div>
+                                <strong>Marketplace</strong>
+                                <span>Buy &amp; sell safely</span>
+                            </div>
+                        </div>
+                        <div class="float-card float-card-2">
+                            <i class="bi bi-house-door"></i>
+                            <div>
+                                <strong>Housing</strong>
+                                <span>Find roommates</span>
+                            </div>
+                        </div>
+                        <div class="float-card float-card-3">
+                            <i class="bi bi-mortarboard"></i>
+                            <div>
+                                <strong>Tutoring</strong>
+                                <span>Learn &amp; teach</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
+        <div class="hero-wave"></div>
     </header>
 
     <main>
+        <!-- ================= ABOUT ================= -->
         <section id="about" class="section">
             <div class="container">
-                <div class="row align-items-center">
-                    <div class="col-md-6">
-                        <h2>About Unicircle</h2>
-                        <p>The UniCircle Kickstart Dashboard is a centralized platform designed to help university students manage their everyday non-academic needs in one secure place. Instead of juggling scattered sources like social media or generic marketplaces, students can use this dashboard to buy and sell used items, find shared housing, or connect with tutors and learners—all within a trusted student-only environment. With an intuitive interface and built-in verification, UniCircle ensures safety, convenience, and collaboration, allowing students to focus more on their academic goals while staying supported by their peers.</p>
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 reveal">
+                        <span class="section-eyebrow">About the project</span>
+                        <h2 class="section-title">A single platform for everyday student life</h2>
+                        <p class="section-text">A platform named Uni Circle has been proposed to support university students in managing essential non-academic tasks that often interfere with their studies. Common challenges such as buying or selling used items, finding shared accommodation, or seeking tutoring assistance are typically handled through scattered and unreliable sources like social media groups or generic marketplaces. These platforms are not designed with student needs in mind, leading to confusion, wasted time, and safety concerns. Uni Circle aims to address these issues by creating a secure, student-only environment where these activities can be organized, trusted, and easily accessed.</p>
+                        <p class="section-text">The system is designed to support three main types of users: (1) Students who want to buy or sell used items, who will be able to post, browse, negotiate, and complete transactions within a verified network, using in-app messaging and peer ratings to build trust; (2) Room seekers and providers, who can post or search for available shared rooms or housing listings, with the confidence that all users are verified students, enhancing safety and reducing risks often associated with public listings; and (3) Tutors and learners, where tutors can create profiles outlining the subjects they teach, their availability, and expected rates, while learners can post &ldquo;Tutor Needed&rdquo; requests, browse tutor profiles, and filter options based on ratings and scheduling preferences. All communication will take place within the platform, and student verification will be required to maintain a trusted environment. A rating and review system will help ensure transparency and accountability. By bringing together these essential services marketplace, housing, and academic support into one unified and secure system, Uni Circle is expected to reduce everyday hassle, promote peer collaboration, cut unnecessary costs, and allow students to concentrate more on their academic goals while staying supported by a strong student network.</p>
                     </div>
-                    <div class="col-md-6 text-center">
-                        <img src="illustration.JPG" class="img-fluid" alt="Community illustration">
+                    <div class="col-lg-6 reveal">
+                        <div class="about-visual">
+                            <img src="assets/images/illustration.JPG" alt="UniCircle community illustration">
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="features" class="section bg-light">
+        <!-- ================= OBJECTIVES ================= -->
+        <section id="objectives" class="section section-tint">
             <div class="container">
-                <h2 class="text-center mb-5">Key Features</h2>
-                <div class="row">
-                    <div class="col-md-4 mb-4">
-                        <div class="card h-100 p-4">
-                            <div class="card-body">
-                                <h5 class="card-title">User Profile & Verification</h5>
-                                <p class="card-text">Secure registration with university email verification and a profile snapshot with edit and update options.</p>
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">Goals &amp; objectives</span>
+                    <h2 class="section-title">What UniCircle sets out to achieve</h2>
+                    <p class="section-sub">The specific objectives of the project, taken directly from the project documentation.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4 reveal">
+                        <article class="info-card h-100">
+                            <span class="icon-pill"><i class="bi bi-shield-lock"></i></span>
+                            <h3>Provide a Secure and Verified Platform</h3>
+                            <p>To implement a robust authentication and user verification system using university credentials to ensure secure access, protect user information, and build trust within the community.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4 reveal">
+                        <article class="info-card h-100">
+                            <span class="icon-pill"><i class="bi bi-diagram-3"></i></span>
+                            <h3>Integrate Essential Student Services</h3>
+                            <p>To develop a unified platform that enables users to buy and sell used items, find shared accommodation, offer or request tutoring services, and communicate efficiently without relying on multiple external platforms.</p>
+                        </article>
+                    </div>
+                    <div class="col-md-4 reveal">
+                        <article class="info-card h-100">
+                            <span class="icon-pill"><i class="bi bi-stars"></i></span>
+                            <h3>Enhance User Experience, Collaboration, and System Quality</h3>
+                            <p>To design a responsive and accessible interface with features such as advanced search, in-app messaging, and ratings and reviews to improve usability and collaboration, while following Scrum methodology and software engineering best practices to ensure a reliable, scalable, secure, and maintainable system that supports future enhancements and increasing user demand.</p>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= FEATURES ================= -->
+        <section id="features" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">Product functions</span>
+                    <h2 class="section-title">Everything students need, in one place</h2>
+                    <p class="section-sub">The major functions of the system as defined in the Software Requirements Specification.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-xl-4 reveal">
+                        <article class="feature-card h-100">
+                            <span class="feature-icon icon-orange"><i class="bi bi-person-badge"></i></span>
+                            <h3>User Account and Verification Management</h3>
+                            <ul class="feature-list">
+                                <li>Register using a valid university email address.</li>
+                                <li>Verify identity via OTP sent to the university email.</li>
+                                <li>Log in securely and manage personal profile information.</li>
+                                <li>Recover forgotten passwords through email-based OTP verification.</li>
+                            </ul>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4 reveal">
+                        <article class="feature-card h-100">
+                            <span class="feature-icon icon-olive"><i class="bi bi-bag"></i></span>
+                            <h3>Marketplace (Buy &amp; Sell Used Items)</h3>
+                            <ul class="feature-list">
+                                <li>Create product listings with descriptions, images, and prices.</li>
+                                <li>Search and filter available items by keywords, categories, or price range.</li>
+                                <li>Communicate with buyers/sellers through in-app messaging.</li>
+                                <li>Rate and review transaction partners after a sale is completed.</li>
+                            </ul>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4 reveal">
+                        <article class="feature-card h-100">
+                            <span class="feature-icon icon-olive-dark"><i class="bi bi-house-heart"></i></span>
+                            <h3>Accommodation (Roommate &amp; Housing Finder)</h3>
+                            <ul class="feature-list">
+                                <li>Post housing listings with rent, location, photos, and roommate preferences.</li>
+                                <li>Browse and filter available accommodations by rent, location, or number of roommates.</li>
+                                <li>Chat with potential roommates or providers securely within the platform.</li>
+                                <li>Leave ratings and reviews for housing interactions.</li>
+                            </ul>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4 reveal">
+                        <article class="feature-card h-100">
+                            <span class="feature-icon icon-orange"><i class="bi bi-mortarboard"></i></span>
+                            <h3>Tutoring &amp; Learning Support</h3>
+                            <ul class="feature-list">
+                                <li>Create detailed tutor profiles including subjects, availability, and hourly fees.</li>
+                                <li>Search for tutors by subject, availability, or review ratings.</li>
+                                <li>Post &ldquo;Tutor Needed&rdquo; requests with specific learning preferences.</li>
+                                <li>Communicate between tutors and learners via in-app chat.</li>
+                                <li>Rate and review tutoring sessions after completion.</li>
+                            </ul>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4 reveal">
+                        <article class="feature-card h-100">
+                            <span class="feature-icon icon-olive"><i class="bi bi-shield-check"></i></span>
+                            <h3>Administrative &amp; Moderation Functions</h3>
+                            <ul class="feature-list">
+                                <li>Verify and approve/reject student account registrations.</li>
+                                <li>Monitor all user-generated content (listings, messages, reviews).</li>
+                                <li>Resolve disputes, handle user reports, and suspend/ban violating accounts.</li>
+                                <li>View platform analytics including user activity and popular listings.</li>
+                            </ul>
+                        </article>
+                    </div>
+                    <div class="col-md-6 col-xl-4 reveal">
+                        <article class="feature-card h-100">
+                            <span class="feature-icon icon-olive-dark"><i class="bi bi-chat-dots"></i></span>
+                            <h3>Cross-Module Support Functions</h3>
+                            <ul class="feature-list">
+                                <li>In-app messaging system available across all three service modules.</li>
+                                <li>Unified ratings and review system for trust and transparency.</li>
+                                <li>Responsive web interface accessible from desktop, tablet, and mobile browsers.</li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DESIGN PREVIEW ================= -->
+        <section id="preview" class="section section-dark">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow light">UI/UX design specification</span>
+                    <h2 class="section-title text-white">A look at the UniCircle experience</h2>
+                    <p class="section-sub light">Screens extracted directly from the Figma UI/UX specification in the project documentation.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-6 col-md-4 col-lg-3 reveal">
+                        <button class="preview-card" type="button" data-bs-toggle="modal" data-bs-target="#imageModal"
+                                data-img="assets/images/docs/requirement_analyssis_p33_7.png" data-caption="Splash / Cover Screen">
+                            <img src="assets/images/docs/requirement_analyssis_p33_7.png" alt="Splash / Cover Screen">
+                            <span class="preview-label">Splash / Cover Screen</span>
+                        </button>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 reveal">
+                        <button class="preview-card" type="button" data-bs-toggle="modal" data-bs-target="#imageModal"
+                                data-img="assets/images/docs/requirement_analyssis_p34_12.png" data-caption="Home Screen">
+                            <img src="assets/images/docs/requirement_analyssis_p34_12.png" alt="Home Screen">
+                            <span class="preview-label">Home Screen</span>
+                        </button>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 reveal">
+                        <button class="preview-card" type="button" data-bs-toggle="modal" data-bs-target="#imageModal"
+                                data-img="assets/images/docs/requirement_analyssis_p35_14.png" data-caption="Market Screen">
+                            <img src="assets/images/docs/requirement_analyssis_p35_14.png" alt="Market Screen">
+                            <span class="preview-label">Market Screen</span>
+                        </button>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 reveal">
+                        <button class="preview-card" type="button" data-bs-toggle="modal" data-bs-target="#imageModal"
+                                data-img="assets/images/docs/requirement_analyssis_p35_13.png" data-caption="House Listing Screen">
+                            <img src="assets/images/docs/requirement_analyssis_p35_13.png" alt="House Listing Screen">
+                            <span class="preview-label">House Listing Screen</span>
+                        </button>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 reveal">
+                        <button class="preview-card" type="button" data-bs-toggle="modal" data-bs-target="#imageModal"
+                                data-img="assets/images/docs/requirement_analyssis_p36_19.png" data-caption="Tutor Screen">
+                            <img src="assets/images/docs/requirement_analyssis_p36_19.png" alt="Tutor Screen">
+                            <span class="preview-label">Tutor Screen</span>
+                        </button>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 reveal">
+                        <button class="preview-card" type="button" data-bs-toggle="modal" data-bs-target="#imageModal"
+                                data-img="assets/images/docs/requirement_analyssis_p36_18.png" data-caption="Create Listing Screen">
+                            <img src="assets/images/docs/requirement_analyssis_p36_18.png" alt="Create Listing Screen">
+                            <span class="preview-label">Create Listing Screen</span>
+                        </button>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 reveal">
+                        <button class="preview-card" type="button" data-bs-toggle="modal" data-bs-target="#imageModal"
+                                data-img="assets/images/docs/requirement_analyssis_p37_22.png" data-caption="Admin Panel Screen">
+                            <img src="assets/images/docs/requirement_analyssis_p37_22.png" alt="Admin Panel Screen">
+                            <span class="preview-label">Admin Panel Screen</span>
+                        </button>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 reveal">
+                        <a class="preview-card preview-link" href="pages/dashboard.html">
+                            <span class="preview-link-icon"><i class="bi bi-window-stack"></i></span>
+                            <span class="preview-label">Open Dashboard Demo</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= PLANNING ================= -->
+        <section id="planning" class="section section-tint">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">Project planning</span>
+                    <h2 class="section-title">How UniCircle is planned and delivered</h2>
+                    <p class="section-sub">Planning figures, process model and schedule taken from the project management documentation.</p>
+                </div>
+
+                <div class="row g-4 mb-5">
+                    <div class="col-6 col-lg-3 reveal">
+                        <div class="plan-stat">
+                            <i class="bi bi-calendar-week"></i>
+                            <span class="plan-stat-value">5 weeks</span>
+                            <span class="plan-stat-label">Development phase</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3 reveal">
+                        <div class="plan-stat">
+                            <i class="bi bi-people"></i>
+                            <span class="plan-stat-value">3</span>
+                            <span class="plan-stat-label">Software developers</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3 reveal">
+                        <div class="plan-stat">
+                            <i class="bi bi-hourglass-split"></i>
+                            <span class="plan-stat-value">540 hrs</span>
+                            <span class="plan-stat-label">Estimated effort</span>
+                        </div>
+                    </div>
+                    <div class="col-6 col-lg-3 reveal">
+                        <div class="plan-stat">
+                            <i class="bi bi-cash-coin"></i>
+                            <span class="plan-stat-value">Tk 540,000</span>
+                            <span class="plan-stat-label">Total project cost</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-5 reveal">
+                        <div class="panel h-100">
+                            <h3 class="panel-title"><i class="bi bi-arrow-repeat me-2"></i>Process Model</h3>
+                            <p class="mb-3">The Scrum Agile Process Model has been selected for the development of UniCircle.</p>
+                            <p class="panel-muted">The proposal specifies a five-week development phase for implementation of the system. Based on the Bottom-Up calculation and supported by the independent COCOMO analysis, three software developers are considered an appropriate development team size for UniCircle.</p>
+                            <div class="timeline">
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Requirements Analysis</span><span class="tl-weeks">1 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">System Design</span><span class="tl-weeks">1 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Authentication &amp; User Management</span><span class="tl-weeks">1 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Marketplace Module</span><span class="tl-weeks">1.5 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Housing Module</span><span class="tl-weeks">1 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Tutoring Module</span><span class="tl-weeks">1 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Communication / Chat Module</span><span class="tl-weeks">1 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Administration Panel</span><span class="tl-weeks">0.5 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Integration &amp; Security Testing</span><span class="tl-weeks">1 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Testing &amp; Quality Assurance</span><span class="tl-weeks">1 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Deployment</span><span class="tl-weeks">1 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Training</span><span class="tl-weeks">0.5 wk</span></div>
+                                <div class="timeline-item"><span class="tl-dot"></span><span class="tl-name">Documentation</span><span class="tl-weeks">1 wk</span></div>
+                            </div>
+                            <blockquote class="panel-quote">delivering a reliable and secure platform that integrates marketplace, housing, tutoring, and communication services within a verified university community.</blockquote>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-7 reveal">
+                        <div class="panel h-100">
+                            <h3 class="panel-title"><i class="bi bi-diagram-2 me-2"></i>Activity &amp; System Planning</h3>
+                            <div class="diagram-wrap mb-4">
+                                <img src="assets/images/docs/management_initials_p11_3.png" alt="UniCircle activity diagram showing the project schedule">
+                            </div>
+                            <div class="diagram-wrap">
+                                <img src="assets/images/docs/requirement_analyssis_p7_1.png" alt="UniCircle system components diagram">
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-4 mb-4">
-                        <div class="card h-100 p-4">
-                            <div class="card-body">
-                                <h5 class="card-title">Marketplace Management</h5>
-                                <p class="card-text">Post and browse used items with descriptions, images, and prices. Track active, sold, and pending listings.</p>
+                </div>
+
+                <div class="row g-4 mt-1">
+                    <div class="col-lg-7 reveal">
+                        <div class="panel h-100">
+                            <h3 class="panel-title"><i class="bi bi-receipt me-2"></i>Budget Breakdown</h3>
+                            <div class="table-responsive">
+                                <table class="table budget-table align-middle mb-0">
+                                    <thead>
+                                        <tr><th>Item</th><th class="text-end">Amount</th></tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td>Requirements Analysis</td><td class="text-end">Tk 30,000</td></tr>
+                                        <tr><td>System Design</td><td class="text-end">Tk 40,000</td></tr>
+                                        <tr><td>Software Development</td><td class="text-end">Tk 250,000</td></tr>
+                                        <tr><td>Testing &amp; Quality Assurance</td><td class="text-end">Tk 60,000</td></tr>
+                                        <tr><td>Deployment (Hosting, Domain, SSL, Cloud Storage)</td><td class="text-end">Tk 40,000</td></tr>
+                                        <tr><td>Training</td><td class="text-end">Tk 20,000</td></tr>
+                                        <tr><td>Documentation</td><td class="text-end">Tk 20,000</td></tr>
+                                        <tr><td>Maintenance (if applicable)</td><td class="text-end">Tk 80,000</td></tr>
+                                    </tbody>
+                                    <tfoot>
+                                        <tr><th>Total</th><th class="text-end">Tk 540,000</th></tr>
+                                    </tfoot>
+                                </table>
                             </div>
                         </div>
                     </div>
-                    <div class="col-md-4 mb-4">
-                        <div class="card h-100 p-4">
-                            <div class="card-body">
-                                <h5 class="card-title">Housing Hub</h5>
-                                <p class="card-text">Post accommodation ads and browse listings with filters. Connect safely with verified roommates or landlords.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4 mb-4">
-                        <div class="card h-100 p-4">
-                            <div class="card-body">
-                                <h5 class="card-title">Tutoring & Learning</h5>
-                                <p class="card-text">Tutors can create profiles and learners can post “Tutor Needed” requests. Search and filter tutors by subject, rating, or schedule.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4 mb-4">
-                        <div class="card h-100 p-4">
-                            <div class="card-body">
-                                <h5 class="card-title">Communication Center</h5>
-                                <p class="card-text">Built-in chat for buyers, sellers, roommates, and tutors. Notifications for new messages and requests.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4 mb-4">
-                        <div class="card h-100 p-4">
-                            <div class="card-body">
-                                <h5 class="card-title">Trust & Transparency</h5>
-                                <p class="card-text">Rating and review system for all interactions. Track feedback on transactions, housing, and tutoring sessions.</p>
-                            </div>
+                    <div class="col-lg-5 reveal">
+                        <div class="panel h-100">
+                            <h3 class="panel-title"><i class="bi bi-people-fill me-2"></i>Project Team</h3>
+                            <p class="panel-muted mb-3">Group Name: UNIFY &middot; Course: Software Engineering &middot; Section I</p>
+                            <ul class="team-list">
+                                <li><span class="team-avatar">MR</span><div><strong>Md Foize Khan Rion</strong><small>23-52521-2</small></div></li>
+                                <li><span class="team-avatar">ZS</span><div><strong>Zarin Anjum Saimee</strong><small>23-52560-2</small></div></li>
+                                <li><span class="team-avatar">MT</span><div><strong>Md.Fahad Islam Togor</strong><small>23-50688-1</small></div></li>
+                                <li><span class="team-avatar">EN</span><div><strong>Estiak Ahmed Al- Nahian</strong><small>23-50698-1</small></div></li>
+                                <li><span class="team-avatar">AA</span><div><strong>Ashiqur Rahman Ashik</strong><small>23-50734-1</small></div></li>
+                            </ul>
+                            <p class="panel-muted mt-3 mb-0">Course Instructor: JUBAYER AHAMED, Lecturer, Faculty, Department of Computer Science</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="contact" class="section">
-            <div class="container text-center">
-                <h2>Join the Waitlist</h2>
-                <p class="lead">Be the first to know when Unicircle launches.</p>
-                <form class="row justify-content-center">
-                    <div class="col-md-5">
-                        <input type="email" class="form-control form-control-lg" placeholder="Enter your email">
+        <!-- ================= DOCUMENTATION ================= -->
+        <section id="docs" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">Documentation</span>
+                    <h2 class="section-title">Read the full project documents</h2>
+                    <p class="section-sub">Every planning decision, requirement and design on this page is sourced from these documents. View them directly in the browser.</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4 reveal">
+                        <article class="doc-card h-100">
+                            <span class="doc-icon"><i class="bi bi-file-earmark-text"></i></span>
+                            <h3>Requirement Analysis</h3>
+                            <p>Software Requirements Specification for UniCircle: The Unified Student Ecosystem.</p>
+                            <div class="doc-actions">
+                                <button type="button" class="btn btn-brand btn-sm" data-bs-toggle="modal" data-bs-target="#pdfModal"
+                                        data-pdf="Documentation/Requirement%20Analyssis.pdf" data-title="Software Requirements Specification">
+                                    <i class="bi bi-eye me-1"></i>View
+                                </button>
+                                <a class="btn btn-ghost btn-sm" href="Documentation/Requirement%20Analyssis.pdf" target="_blank" rel="noopener">
+                                    <i class="bi bi-box-arrow-up-right me-1"></i>Open
+                                </a>
+                                <a class="btn btn-ghost btn-sm" href="Documentation/Requirement%20Analyssis.pdf" download>
+                                    <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </article>
                     </div>
-                    <div class="col-md-2">
-                        <button type="submit" class="btn btn-primary btn-lg">Notify Me</button>
+                    <div class="col-md-4 reveal">
+                        <article class="doc-card h-100">
+                            <span class="doc-icon"><i class="bi bi-clipboard-data"></i></span>
+                            <h3>Management Initials</h3>
+                            <p>Feasibility study, process model, effort estimation, risk analysis and project budget.</p>
+                            <div class="doc-actions">
+                                <button type="button" class="btn btn-brand btn-sm" data-bs-toggle="modal" data-bs-target="#pdfModal"
+                                        data-pdf="Documentation/Management%20Initials.pdf" data-title="Management Initials">
+                                    <i class="bi bi-eye me-1"></i>View
+                                </button>
+                                <a class="btn btn-ghost btn-sm" href="Documentation/Management%20Initials.pdf" target="_blank" rel="noopener">
+                                    <i class="bi bi-box-arrow-up-right me-1"></i>Open
+                                </a>
+                                <a class="btn btn-ghost btn-sm" href="Documentation/Management%20Initials.pdf" download>
+                                    <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </article>
                     </div>
-                </form>
+                    <div class="col-md-4 reveal">
+                        <article class="doc-card h-100">
+                            <span class="doc-icon"><i class="bi bi-journal-richtext"></i></span>
+                            <h3>Initial Report</h3>
+                            <p>Project proposal, overall description, actors, use cases and system constraints.</p>
+                            <div class="doc-actions">
+                                <button type="button" class="btn btn-brand btn-sm" data-bs-toggle="modal" data-bs-target="#pdfModal"
+                                        data-pdf="Documentation/Initial.pdf" data-title="Initial Report">
+                                    <i class="bi bi-eye me-1"></i>View
+                                </button>
+                                <a class="btn btn-ghost btn-sm" href="Documentation/Initial.pdf" target="_blank" rel="noopener">
+                                    <i class="bi bi-box-arrow-up-right me-1"></i>Open
+                                </a>
+                                <a class="btn btn-ghost btn-sm" href="Documentation/Initial.pdf" download>
+                                    <i class="bi bi-download"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= WISHLIST / INTERESTED ================= -->
+        <section id="wishlist" class="section section-wishlist">
+            <div class="container">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-5 reveal">
+                        <span class="section-eyebrow light">Wishlist</span>
+                        <h2 class="section-title text-white">Be first in line for UniCircle</h2>
+                        <p class="section-sub light mb-4">Interested in a secure, student-only ecosystem for marketplace, housing and tutoring? Add yourself to the wishlist and tell us what you need most.</p>
+                        <ul class="wishlist-points">
+                            <li><i class="bi bi-check-circle-fill"></i>No account or registration required</li>
+                            <li><i class="bi bi-check-circle-fill"></i>Your details go straight to the project team by email</li>
+                            <li><i class="bi bi-check-circle-fill"></i>Help shape the features students want first</li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-7 reveal">
+                        <div class="wishlist-card">
+                            <h3 class="wishlist-card-title"><i class="bi bi-heart-fill me-2"></i>Interested / Wishlist</h3>
+                            <form id="wishlistForm" novalidate>
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label for="fullName" class="form-label">Full name</label>
+                                        <input type="text" class="form-control" id="fullName" name="fullName" placeholder="Your full name" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="email" class="form-label">University email</label>
+                                        <input type="email" class="form-control" id="email" name="email" placeholder="you@university.edu" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="studentId" class="form-label">Student ID</label>
+                                        <input type="text" class="form-control" id="studentId" name="studentId" placeholder="e.g. 23-52521-2">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="university" class="form-label">University</label>
+                                        <input type="text" class="form-control" id="university" name="university" placeholder="Your university">
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="interest" class="form-label">I am interested in</label>
+                                        <select class="form-select" id="interest" name="interest" required>
+                                            <option value="" selected disabled>Choose a service</option>
+                                            <option value="Marketplace">Marketplace</option>
+                                            <option value="Housing">Housing</option>
+                                            <option value="Tutoring">Tutoring</option>
+                                            <option value="All services">All services</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-12">
+                                        <label for="message" class="form-label">Message <span class="text-muted fw-normal">(optional)</span></label>
+                                        <textarea class="form-control" id="message" name="message" rows="3" placeholder="Tell us what you are looking for"></textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <button type="submit" class="btn btn-brand btn-lg w-100">
+                                            <i class="bi bi-envelope-paper me-2"></i>Send My Interest
+                                        </button>
+                                    </div>
+                                </div>
+                                <p class="form-hint mt-3 mb-0">
+                                    <i class="bi bi-info-circle me-1"></i>
+                                    Submitting opens your email app with all fields filled in, addressed to
+                                    <strong>promiseitsnotfake@gmail.com</strong>.
+                                </p>
+                                <div id="wishlistStatus" class="form-status mt-3" role="status" aria-live="polite"></div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
 
+    <!-- ================= FOOTER ================= -->
     <footer class="footer">
-        <p>&copy; 2025 Unicircle. All rights reserved.</p>
+        <div class="container">
+            <div class="row g-4 align-items-start">
+                <div class="col-lg-5">
+                    <a class="footer-brand d-inline-flex align-items-center gap-2 mb-3" href="#home">
+                        <span class="brand-mark">UC</span>
+                        <span class="brand-text">UniCircle</span>
+                    </a>
+                    <p class="footer-text">The Unified Student Ecosystem.<br>UniCircle - a secure, university-focused platform designed to simplify essential non-academic activities.</p>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <h4 class="footer-title">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#preview">Preview</a></li>
+                        <li><a href="#planning">Planning</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-lg-4">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#docs">Documentation</a></li>
+                        <li><a href="pages/dashboard.html">Dashboard demo</a></li>
+                        <li><a href="#wishlist">Wishlist</a></li>
+                        <li><a href="mailto:promiseitsnotfake@gmail.com">promiseitsnotfake@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="footer-divider">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+                <span class="footer-small">&copy; 2026 UniCircle &middot; Group UNIFY. All rights reserved.</span>
+                <span class="footer-small">Built from the UniCircle project documentation.</span>
+            </div>
+        </div>
     </footer>
 
+    <!-- ================= PDF MODAL ================= -->
+    <div class="modal fade" id="pdfModal" tabindex="-1" aria-labelledby="pdfModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="pdfModalLabel">Documentation</h5>
+                    <div class="ms-auto d-flex align-items-center gap-2">
+                        <a id="pdfOpenTab" class="btn btn-ghost btn-sm" href="#" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right me-1"></i>Open in new tab</a>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                </div>
+                <div class="modal-body p-0">
+                    <iframe id="pdfFrame" title="PDF document viewer" src="about:blank"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= IMAGE MODAL ================= -->
+    <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content image-modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="imageModalLabel">Design preview</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="modalImage" src="" alt="Enlarged design preview">
+                </div>
+            </div>
+        </div>
+    </div>
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
+    <script src="assets/js/script.js"></script>
 </body>
 </html>
+

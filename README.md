@@ -11,6 +11,34 @@ Students can quickly manage their marketplace posts, accommodation listings, and
 
 ---
 
+## 🗂️ Project Structure
+
+```
+Unicircle/
+├── index.html                  # Hero / landing page (documentation-driven)
+├── assets/
+│   ├── css/
+│   │   ├── style.css           # Landing page design system
+│   │   └── dashboard.css       # Dashboard styles
+│   ├── js/
+│   │   └── script.js           # Nav, reveal, PDF/image viewers, wishlist form
+│   └── images/
+│       ├── illustration.JPG
+│       ├── acc.png
+│       └── docs/               # Screens & diagrams extracted from the PDFs
+├── pages/
+│   └── dashboard.html          # Student dashboard demo
+├── Documentation/              # Source PDFs (SRS, management, initial report)
+└── docs/
+    └── notes/                  # Task notes (T1–T5, instructions)
+```
+
+The landing page reads directly from the `Documentation/` PDFs: the objectives, features, planning, budget, team and UI screens are all sourced from those documents, and every PDF can be viewed in-browser from the page.
+
+> **Wishlist instead of login:** there is no login/registration flow. Visitors fill in the interested/wishlist form and the submitted fields open a pre-filled email addressed to `promiseitsnotfake@gmail.com`.
+
+---
+
 ## ⭐ Features
 
 ### 🔐 User Profile & Verification
